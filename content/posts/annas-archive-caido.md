@@ -1,7 +1,7 @@
 ---
 title: "Voltearon Annas Archive - Defendamos la piratería"
 description: "Me acabo de enterar de esta horrible noticia."
-date: "2026-12-17"
+date: 2026-12-17
 tags:["web", "microblogging", "lectura"]
 ---
 Amanecí con esta noticia de la peor manera posible: queriendo entrar a la página... para... "curiosear" y encontrarme con este cartel
