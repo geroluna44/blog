@@ -73,7 +73,7 @@ function parseFrontmatter(raw) {
 }
 
 function formatDate(dateStr) {
-  return new Date(dateStr).toLocaleDateString("es-ES", {
+  return new Date(dateStr).toLocaleDateString("es-AR", {
     year: "numeric",
     month: "long",
     day: "numeric",
