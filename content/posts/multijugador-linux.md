@@ -2,7 +2,7 @@
 title: "Juegos multijugador en Linux"
 description: "Pequeña reflexión y lista de juegos que se pueden jugar en Linux que son multijugador"
 tags: ["videojuegos"]
-date: 2026-12-19T15:00T0::00
+date: 2026-12-19T15:00:00
 ---
 Me encantan los videojuegos. Juego videojuegos desde que tengo uso de razón, aprendí el abecedario y los números gracias a ellos. Ya llevo dos años consecutivos usando Linux como mi sistema operativo principal, sin embargo, me crié en un mundo de Windows.
 
